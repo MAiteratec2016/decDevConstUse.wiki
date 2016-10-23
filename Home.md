@@ -1,0 +1,3 @@
+Commits generated with: FIRST_COMMIT_SINCE=15768000 LAST_COMMIT_SINCE=2678400 MAX_SHIFT=3600 MIN_MOD_FACTOR=1 MAX_MOD_FACTOR=1.1
+
+Access Logs generated with: default settings
